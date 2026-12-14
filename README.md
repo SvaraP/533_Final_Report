@@ -15,4 +15,4 @@ bin\ycsb.bat run mongodb -s -P workloads/<workload> -p recordcount=856000 -p ope
 - `<database>`: `ycsb_1gb` (low duplication), `ycsb_1gb_highdup` (high)
 
 ## Not included
-Scripts and commands for [list only what you really can't find] were not saved.
+Exact scripts and commands for 10GB and 15GB were not saved.
