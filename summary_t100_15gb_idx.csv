@@ -1,0 +1,4 @@
+mix,n,throughput_ops_mean,throughput_ops_sd,throughput_ops_ci95,read_avg_ms_mean,read_avg_ms_sd,read_avg_ms_ci95,read_p99_ms_mean,read_p99_ms_sd,read_p99_ms_ci95,update_avg_ms_mean,update_avg_ms_sd,update_avg_ms_ci95,update_p99_ms_mean,update_p99_ms_sd,update_p99_ms_ci95
+90_10,5,1136.75,282.44,350.64,90.01,17.61,21.87,556.34,216.75,269.09,91.89,18.11,22.49,571.7,242.29,300.8
+50_50,5,1269.04,610.95,758.47,109.36,90.92,112.88,824.37,915.97,1137.14,107.56,86.32,107.17,801.15,861.82,1069.92
+10_90,5,2073.64,577.77,717.29,52.74,22.59,28.04,382.85,475.73,590.61,51.95,20.58,25.55,345.39,390.33,484.58
